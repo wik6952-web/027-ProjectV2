@@ -1,0 +1,285 @@
+
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>เข้าสู่ระบบ | เที่ยวบ้านเรา</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body.login-page {
+    margin: 0;
+    font-family: Tahoma, sans-serif;
+    background: #EAF7FF;
+    color: #40566B;
+    line-height: 1.65;
+}
+
+/* ส่วนหัว */
+.login-page header {
+    background: linear-gradient(135deg, #A9DDF5, #D8F1FF);
+    padding: 20px 30px;
+}
+
+.login-page .site-name {
+    color: #23658A;
+    font-size: 28px;
+    font-weight: bold;
+    margin: 0 0 15px;
+}
+
+/* เมนู */
+.login-page nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.login-page nav a {
+    display: block;
+    padding: 8px 15px;
+    color: #245B78;
+    background: white;
+    text-decoration: none;
+    font-size: 15px;
+    border-radius: 25px;
+    transition: 0.3s;
+}
+
+.login-page nav a:hover {
+    background: #55B4E5;
+    color: white;
+}
+
+/* กล่องเข้าสู่ระบบ */
+.login-page .login-container {
+    width: 90%;
+    max-width: 420px;
+    margin: 45px auto;
+    padding: 30px;
+    background: white;
+    border-radius: 18px;
+    box-shadow: 0 5px 20px rgba(80, 150, 190, 0.18);
+}
+
+.login-page .login-container h1 {
+    text-align: center;
+    color: #287FAE;
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.login-page .login-subtitle {
+    text-align: center;
+    color: #7895A8;
+    font-size: 14px;
+    margin-bottom: 30px;
+}
+
+/* ช่องกรอกข้อมูล */
+.login-page label {
+    display: block;
+    font-weight: bold;
+    color: #405F75;
+    margin: 15px 0 8px;
+}
+
+.login-page input,
+.login-page select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #C7E5F5;
+    border-radius: 9px;
+    font-size: 14px;
+    background: #F8FDFF;
+    color: #40566B;
+    outline: none;
+}
+
+.login-page input:focus,
+.login-page select:focus {
+    border-color: #55B4E5;
+    box-shadow: 0 0 5px rgba(85, 180, 229, 0.25);
+}
+
+/* ช่องรหัสผ่าน */
+.login-page .password-box {
+    display: flex;
+    gap: 8px;
+}
+
+.login-page .password-box input {
+    flex: 1;
+    min-width: 0;
+}
+
+.login-page .password-box button {
+    padding: 10px 15px;
+    background: #83C9ED;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.login-page .password-box button:hover {
+    background: #287FAE;
+}
+
+/* ปุ่มเข้าสู่ระบบ */
+.login-page .login-button {
+    width: 100%;
+    padding: 13px;
+    margin-top: 25px;
+    background: #55B4E5;
+    color: white;
+    border: none;
+    border-radius: 25px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.login-page .login-button:hover {
+    background: #287FAE;
+}
+
+/* ข้อมูลบัญชีทดลอง */
+.login-page .login-info {
+    background: #EAF7FF;
+    padding: 15px;
+    margin-top: 25px;
+    border-radius: 10px;
+    border: 1px solid #C7E5F5;
+    color: #52758C;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+.login-page .login-info p {
+    margin: 5px 0;
+}
+
+.login-page .login-info strong {
+    color: #287FAE;
+}
+
+/* ส่วนท้าย */
+.login-page footer {
+    background: #B9E4F8;
+    color: #315F78;
+    text-align: center;
+    padding: 18px;
+    margin-top: 40px;
+}
+
+/* โทรศัพท์ */
+@media (max-width: 480px) {
+    .login-page header {
+        padding: 15px;
+    }
+
+    .login-page .site-name {
+        font-size: 24px;
+    }
+
+    .login-page nav ul {
+        gap: 12px;
+    }
+
+    .login-page .login-container {
+        padding: 22px;
+    }
+}
+</style>
+</head>
+
+<body class="login-page">
+
+<header>
+    <p class="site-name">เที่ยวบ้านเรา</p>
+
+    <nav aria-label="เมนูหลัก">
+        <ul>
+            <li><a href="index.html">หน้าแรก</a></li>
+            <li><a href="places.html">ที่เที่ยว</a></li>
+            <li><a href="food.html">อาหาร</a></li>
+            <li><a href="plan.html">วางแผนเที่ยว</a></li>
+            <li><a href="travel.html">ข้อมูลการเดินทาง</a></li>
+            <li><a href="login.html">เข้าสู่ระบบ</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main class="login-container">
+
+    <h1>เข้าสู่ระบบ</h1>
+    <p class="login-subtitle">ยินดีต้อนรับสู่เว็บไซต์เที่ยวบ้านเรา</p>
+
+    <form action="#" method="post">
+
+        <label for="username">ชื่อผู้ใช้</label>
+        <input type="text" id="username" name="username"
+        placeholder="กรอกชื่อผู้ใช้" required>
+
+        <label for="password">รหัสผ่าน</label>
+
+        <div class="password-box">
+            <input type="password" id="password" name="password"
+            placeholder="กรอกรหัสผ่าน" required>
+
+            <button type="button" onclick="togglePassword()">
+                แสดง
+            </button>
+        </div>
+
+        <label for="role">ประเภทผู้ใช้งาน</label>
+
+        <select id="role" name="role">
+            <option value="user">สมาชิก (User)</option>
+            <option value="admin">ผู้ดูแลระบบ (Admin)</option>
+        </select>
+
+        <button type="submit" class="login-button">
+            เข้าสู่ระบบ
+        </button>
+
+    </form>
+
+    <div class="login-info">
+        <p><strong>บัญชีทดลองสำหรับฝึกปฏิบัติ</strong></p>
+        <p>Admin: admin / admin123</p>
+        <p>User: user / user123</p>
+        <p>เลือกประเภทผู้ใช้ให้ตรงกับบัญชีที่ใช้เข้าสู่ระบบ</p>
+    </div>
+   <a class="button" href="index.html">
+            กลับหน้าแรก
+</main>
+
+<footer>
+    <p>วรรณิสา 027 | ใบงานฝึกปฏิบัติวิชาการสร้างเว็บไซต์ทางธุรกิจ</p>
+</footer>
+
+<script>
+function togglePassword() {
+    const password = document.getElementById("password");
+
+    if (password.type === "password") {
+        password.type = "text";
+    } else {
+        password.type = "password";
+    }
+}
+</script>
+
+</body>
+</html>
